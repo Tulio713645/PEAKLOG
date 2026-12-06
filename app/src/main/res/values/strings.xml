@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PeakLog</string>
+
+    <!-- Exercise Screen -->
+    <string name="last_log_reference">Último Registro</string>
+    <string name="weight_kg">Peso (kg)</string>
+    <string name="reps">Repetições</string>
+    <string name="save_set">Salvar Série</string>
+    <string name="volume">Volume: %s kg</string>
+
+    <!-- Progress Messages -->
+    <string name="first_exercise_record">🎉 Primeiro registro de %s!</string>
+    <string name="new_pr_weight">🏆 NOVO PR de Carga! +%skg em %s</string>
+    <string name="new_pr_volume">🏆 NOVO PR de Volume! +%skg total em %s</string>
+    <string name="progress_weight">💪 +%skg em %s</string>
+    <string name="progress_reps">💪 +%d rep(s) em %s</string>
+
+    <!-- Run Screen -->
+    <string name="distance_km">Distância (km)</string>
+    <string name="duration">Tempo</string>
+    <string name="pace">Pace: %s/km</string>
+    <string name="save_run">Salvar Corrida</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_weight">Peso e repetições devem ser maiores que zero</string>
+    <string name="error_invalid_distance">Distância e tempo devem ser maiores que zero</string>
+
+    <!-- Settings -->
+    <string name="sound_enabled">Sons ativados</string>
+    <string name="sound_disabled">Sons desativados</string>
+</resources>

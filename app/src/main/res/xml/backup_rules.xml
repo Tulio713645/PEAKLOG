@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Permite backup do banco de dados local -->
+    <include domain="database" path="peaklog_database"/>
+    <include domain="database" path="peaklog_database-shm"/>
+    <include domain="database" path="peaklog_database-wal"/>
+</full-backup-content>
